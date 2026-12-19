@@ -8,7 +8,7 @@
 | [VideoDecode](VideoDecode/README.md) | 倍速再生で表示されないフレームのデコードを省く |
 | [FastPsdTachie](FastPsdTachie/README.md) | PSD 立ち絵の合成結果を使い回す |
 
-動作環境は Windows 11 と、NVIDIA GPU (ドライバー 522.25 以降) です。
+動作環境は Windows 11、NVIDIA GPU (ドライバー 522.25 以降)、YMM4 v4.58.0.0 以降です。YMM4 v4.57 以前では、Releases の v0.2.0 を使ってください。
 
 ## 導入
 
